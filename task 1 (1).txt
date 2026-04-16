@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Film və Dizi Tövsiyəsi</title>
+
+<style>
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#141e30,#243b55);
+color:white;
+text-align:center;
+padding:50px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:#ff9800;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+ul{
+margin-top:30px;
+padding:0;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+li{
+list-style:none;
+background:rgba(255,255,255,0.1);
+padding:15px 25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+li:hover{
+transform:translateY(-5px);
+background:rgba(255,255,255,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<h1>Film və Dizi Tövsiyəsi</h1>
+<button onclick="tovsiye()">Tövsiyə Al</button>
+
+<ul id="list"></ul>
+
+<script>
+function tovsiye(){
+let films=["The Walking Dead","Breaking Bad","Dark","Inception","Interstellar"];
+let text="";
+for(let i=0;i<films.length;i++){
+text+="<li>"+films[i]+"</li>";
+}
+document.getElementById("list").innerHTML=text;
+}
+</script>
+
+</body>
+</html>
